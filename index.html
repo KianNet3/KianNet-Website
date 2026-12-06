@@ -1,161 +1,122 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080808">
-<meta name="description" content="KianNet، وب‌سایت رسمی کیان‌نت؛ معرفی اپلیکیشن، امکانات و پشتیبانی.">
-<meta name="robots" content="index,follow">
+<meta name="description" content="وب‌سایت رسمی KianNet؛ معرفی برنامه، امکانات و سرویس‌های کیان‌نت.">
 <title>KianNet | کیان‌نت</title>
-
 <style>
+:root{--bg:#080808;--panel:#141414;--orange:#ff8500;--white:#f5f5f5;--muted:#aaa;--line:#292929}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
- margin:0;
- background:#080808;
- color:#f5f5f5;
- font-family:Tahoma,Arial,sans-serif;
- line-height:2;
-}
-.container{width:min(1050px,92%);margin:auto}
-header{
- display:flex;justify-content:space-between;
- align-items:center;padding:20px 0;
- border-bottom:1px solid #292929;
-}
-.logo{display:flex;align-items:center;gap:10px;font-size:25px;font-weight:bold}
-.logo-icon{
- background:#ff8500;color:#080808;
- width:43px;height:43px;border-radius:12px;
- display:grid;place-items:center;font-size:27px;
-}
-nav{display:flex;gap:20px}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Tahoma,Arial,sans-serif;line-height:2}
 a{color:inherit;text-decoration:none}
-nav a:hover{color:#ff8500}
-.hero{text-align:center;padding:90px 10px 75px}
-.tag{color:#ff8500;border:1px solid #704000;border-radius:30px;padding:5px 16px}
-h1{font-size:clamp(42px,8vw,72px);line-height:1.3;margin:25px 0}
-.orange{color:#ff8500}
-.hero p{color:#bbb;max-width:650px;margin:0 auto 30px}
-.buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
-.button{padding:10px 23px;border-radius:12px;font-weight:bold;border:1px solid #444}
-.primary{background:#ff8500;color:#080808;border-color:#ff8500}
+.container{width:min(1100px,92%);margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:bold}
+.logo-icon{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--orange);color:#080808;font-size:28px;font-weight:900}
+nav{display:flex;gap:22px;font-size:14px;color:#ddd}
+nav a:hover,footer a:hover{color:var(--orange)}
+.hero{text-align:center;padding:78px 8px 65px}
+.tag{display:inline-block;border:1px solid #704000;color:var(--orange);border-radius:30px;padding:3px 15px;font-size:13px}
+h1{font-size:clamp(42px,8vw,76px);line-height:1.35;margin:22px 0}
+.orange{color:var(--orange)}
+.hero p{max-width:690px;margin:0 auto 28px;color:#bbb}
+.buttons{display:flex;justify-content:center;align-items:center;gap:13px;flex-wrap:wrap}
+.button{display:inline-flex;align-items:center;justify-content:center;border-radius:13px;padding:11px 22px;border:1px solid #444;font-weight:bold;transition:.2s}
+.button:hover{transform:translateY(-2px)}
+.primary{background:var(--orange);color:#080808;border-color:var(--orange)}
 .secondary{background:#171717}
-section{padding:40px 0}
-h2{text-align:center;font-size:28px;margin-bottom:28px}
+.download{display:flex;flex-direction:column;min-width:min(330px,90vw);padding:15px 30px;font-size:22px;box-shadow:0 8px 35px #ff850033}
+.download small{font-size:11px;font-weight:normal;line-height:1.8}
+section{padding:38px 0}
+h2{text-align:center;font-size:29px;margin:0 0 25px}
+.section-sub{text-align:center;color:var(--muted);margin:-15px 0 25px;font-size:14px}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{
- background:#141414;border:1px solid #292929;
- border-radius:17px;padding:23px;
-}
-.card .icon{font-size:28px;color:#ff8500}
-.card h3{margin:5px 0}
-.card p{color:#aaa;font-size:14px}
-.free{
- background:linear-gradient(120deg,#291700,#111);
- border:1px solid #704000;border-radius:20px;
- padding:28px;text-align:center;
-}
-.free strong{color:#ff8500;font-size:25px}
-.free p{margin:8px 0;color:#ddd}
-footer{
- text-align:center;border-top:1px solid #292929;
- padding:30px 0;color:#999;margin-top:30px;
-}
-footer a{color:#eee}
-footer a:hover{color:#ff8500}
-@media(max-width:700px){
- .cards{grid-template-columns:1fr}
- nav{gap:10px;font-size:12px}
- .hero{padding:65px 5px}
-}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card .icon{font-size:29px;color:var(--orange)}
+.card h3{margin:4px 0}
+.card p{color:var(--muted);font-size:14px;margin:4px 0}
+.free{background:linear-gradient(120deg,#291700,#111);border:1px solid #704000;border-radius:20px;padding:28px;text-align:center}
+.free strong{color:var(--orange);font-size:27px}
+.free p{margin:6px 0;color:#ddd}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.price{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
+.price b{display:block;font-size:23px;color:var(--orange)}
+.price span{color:#bbb;font-size:13px}
+.price .button{margin-top:12px;width:100%;font-size:14px;padding:8px}
+.note{text-align:center;color:#888;font-size:12px;margin-top:14px}
+.contact{background:#111;border:1px solid var(--line);border-radius:18px;padding:25px;text-align:center}
+footer{text-align:center;border-top:1px solid var(--line);padding:28px 0;color:#999;margin-top:30px}
+footer .logo{justify-content:center}
+@media(max-width:700px){nav{gap:11px;font-size:11px}.cards,.prices{grid-template-columns:1fr}.hero{padding:58px 4px 45px}h2{font-size:25px}}
 </style>
 </head>
-
 <body>
 <div class="container">
-
 <header>
- <a href="#" class="logo">
-  <span class="logo-icon">K</span>
-  <span>KianNet</span>
- </a>
- <nav>
-  <a href="#features">امکانات</a>
-  <a href="#free">بخش رایگان</a>
-  <a href="#contact">ارتباط</a>
- </nav>
+<a href="#" class="logo"><span class="logo-icon">K</span><span>KianNet</span></a>
+<nav><a href="#features">امکانات</a><a href="#free">رایگان</a><a href="#plans">تعرفه‌ها</a><a href="#contact">ارتباط</a></nav>
 </header>
-
 <main>
 <section class="hero">
- <span class="tag">وب‌سایت رسمی KianNet</span>
- <h1>دنیای اتصال،<br><span class="orange">با KianNet</span></h1>
- <p>
- اپلیکیشن اختصاصی KianNet با طراحی اختصاصی،
- امکانات کاربردی و پشتیبانی از انواع کانفیگ‌ها و سرورها.
- </p>
- <div class="buttons">
-  <a class="button primary" href="https://t.me/kian_Net1">کانال رسمی</a>
-  <a class="button secondary" href="#features">آشنایی با امکانات</a>
- </div>
+<span class="tag">وب‌سایت رسمی KianNet</span>
+<h1>اتصال هوشمندتر،<br><span class="orange">با KianNet</span></h1>
+<p>با اپلیکیشن KianNet به مجموعه‌ای از کانفیگ‌ها و سرورها دسترسی داشته باش، پینگ بگیر و گزینه مناسب‌تر را انتخاب کن.</p>
+<div class="buttons">
+<a class="button primary download" href="https://t.me/kian_Net1">دانلود برنامه KianNet<small>برای دریافت آخرین نسخه، وارد کانال رسمی شوید</small></a>
+<a class="button secondary" href="#features">مشاهده امکانات</a>
+</div>
 </section>
-
 <section id="features">
-<h2>امکانات KianNet</h2>
+<h2>امکانات KianNet VPN</h2>
+<p class="section-sub">ابزارهای کاربردی، در یک محیط ساده و اختصاصی</p>
 <div class="cards">
-
-<div class="card">
- <div class="icon">◈</div>
- <h3>پشتیبانی از کانفیگ‌ها</h3>
- <p>امکان استفاده و مدیریت انواع کانفیگ‌ها و سرورها.</p>
-</div>
-
-<div class="card">
- <div class="icon">⌁</div>
- <h3>بررسی پینگ</h3>
- <p>بررسی سرعت سرورها با قابلیت Ping و انتخاب گزینه مناسب‌تر.</p>
-</div>
-
-<div class="card">
- <div class="icon">◎</div>
- <h3>رابط کاربری اختصاصی</h3>
- <p>طراحی ساده و دسترسی سریع به امکانات برنامه.</p>
-</div>
-
+<div class="card"><div class="icon">◈</div><h3>مجموعه سرورها</h3><p>دسترسی به کانفیگ‌ها و سرورهای متنوع در برنامه.</p></div>
+<div class="card"><div class="icon">⌁</div><h3>بررسی Ping</h3><p>با قابلیت Ping سرورها را بررسی و گزینه مناسب را انتخاب کن.</p></div>
+<div class="card"><div class="icon">◎</div><h3>رابط اختصاصی</h3><p>طراحی ساده و دسترسی سریع به بخش‌های مختلف برنامه.</p></div>
 </div>
 </section>
-
 <section id="free">
 <div class="free">
- <strong>KianNet Free</strong>
- <p>دسترسی به حدود ۱۱۸۰ سرور و کانفیگ در پوشه رایگان.</p>
- <p>۷۰ دقیقه اتصال روزانه با حجم نامحدود</p>
- <p>۴۰ دقیقه اتصال اول + ۳۰ دقیقه اتصال دوم</p>
- <p>تمدید سهمیه هر شب ساعت ۰۰:۰۰</p>
+<strong>KianNet Free</strong>
+<p>حدود ۱۱۸۰ کانفیگ و سرور در پوشه رایگان برنامه</p>
+<p><b>۷۰ دقیقه اتصال روزانه</b> با حجم کاملاً نامحدود</p>
+<p>۴۰ دقیقه اتصال اول + ۳۰ دقیقه اتصال دوم</p>
+<p>تمدید سهمیه هر شب ساعت ۰۰:۰۰</p>
 </div>
 </section>
-
+<section id="plans">
+<h2>تعرفه سرویس‌های KianNet</h2>
+<p class="section-sub">برای خرید یا دریافت راهنمایی، وارد ربات رسمی شوید.</p>
+<div class="prices">
+<div class="price"><b>۵ گیگابایت</b><span>۳۳٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۱۰ گیگابایت</b><span>۶۵٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۱۵ گیگابایت</b><span>۹۵٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۲۰ گیگابایت</b><span>۱۳۰٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۳۰ گیگابایت</b><span>۱۹۵٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۵۰ گیگابایت</b><span>۳۲۰٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۱۰۰ گیگابایت</b><span>۶۵۰٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+</div>
+<p class="note">جزئیات و موجودی سرویس‌ها از طریق ربات فروش اعلام می‌شود.</p>
+</section>
 <section id="contact">
+<div class="contact">
 <h2>ارتباط با KianNet</h2>
 <div class="buttons">
- <a class="button primary" href="https://t.me/kian_Net1">کانال رسمی</a>
- <a class="button secondary" href="https://t.me/kian_20260">پشتیبانی</a>
+<a class="button primary" href="https://t.me/kian_Net1">کانال رسمی</a>
+<a class="button secondary" href="https://t.me/kian_20260">پشتیبانی</a>
+<a class="button secondary" href="https://t.me/KianNet3bot">ربات خرید</a>
+</div>
 </div>
 </section>
 </main>
-
 <footer>
- <div class="logo" style="justify-content:center">
-  <span class="logo-icon">K</span>
-  <span>KianNet</span>
- </div>
- <p><a href="https://t.me/kian_Net1">تلگرام KianNet</a></p>
- <p>© KianNet - All Rights Reserved</p>
+<div class="logo"><span class="logo-icon">K</span><span>KianNet</span></div>
+<p><a href="https://t.me/kian_Net1">تلگرام KianNet</a></p>
+<p>© KianNet - All Rights Reserved</p>
 </footer>
-
 </div>
 </body>
 </html>
