@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://kiannet3.github.io/KianNet-Website/sitemap.xml
