@@ -17,7 +17,7 @@ a{color:inherit;text-decoration:none}
 header{display:flex;align-items:center;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--line)}
 .logo{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:bold}
 .logo-icon{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--orange);color:#080808;font-size:28px;font-weight:900}
-nav{display:flex;gap:22px;font-size:14px;color:#ddd}
+nav{display:flex;gap:14px;font-size:12px;color:#ddd;flex-wrap:wrap}
 nav a:hover,footer a:hover{color:var(--orange)}
 .hero{text-align:center;padding:30px 8px 24px}
 .tag{display:inline-block;border:1px solid #704000;color:var(--orange);border-radius:30px;padding:3px 15px;font-size:13px}
@@ -57,14 +57,14 @@ h2{text-align:center;font-size:24px;margin:0 0 10px}
 footer{text-align:center;border-top:1px solid var(--line);padding:18px 0;color:#999;margin-top:30px}
 footer .logo{justify-content:center}
 @media(max-width:850px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.prices{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:600px){nav{gap:9px;font-size:10px}.logo{font-size:19px}.logo-icon{width:36px;height:36px;font-size:23px}.cards{grid-template-columns:1fr}.prices{grid-template-columns:repeat(2,minmax(0,1fr))}.free-details{grid-template-columns:repeat(3,1fr)}.hero{padding:38px 4px 30px}h2{font-size:23px}.card{padding:13px}.download{font-size:19px}.free{padding:17px}.free-detail{padding:10px 5px}.free-detail b{font-size:16px}}
+@media(max-width:600px){nav{gap:7px;font-size:9px}.logo{font-size:19px}.logo-icon{width:36px;height:36px;font-size:23px}.cards{grid-template-columns:1fr}.prices{grid-template-columns:repeat(2,minmax(0,1fr))}.free-details{grid-template-columns:repeat(3,1fr)}.hero{padding:38px 4px 30px}h2{font-size:23px}.card{padding:13px}.download{font-size:19px}.free{padding:17px}.free-detail{padding:10px 5px}.free-detail b{font-size:16px}}
 </style>
 </head>
 <body>
 <div class="container">
 <header>
 <a href="#" class="logo"><span class="logo-icon">K</span><span>KianNet</span></a>
-<nav><a href="#features">امکانات</a><a href="#free">رایگان</a><a href="#plans">تعرفه‌ها</a><a href="#contact">ارتباط</a></nav>
+<nav><a href="#features">امکانات</a><a href="#free">رایگان</a><a href="#plans">تعرفه‌ها</a><a href="#guide">آموزش</a><a href="#faq">سؤالات</a><a href="#contact">ارتباط</a></nav>
 </header>
 <main>
 <section class="hero">
@@ -122,6 +122,54 @@ footer .logo{justify-content:center}
 </div>
 <p class="note">جزئیات و موجودی سرویس‌ها از طریق ربات فروش اعلام می‌شود.</p>
 </section>
+
+<section id="about">
+<h2>درباره KianNet</h2>
+<p class="feature-intro">KianNet با هدف ساده‌ترکردن دسترسی به سرویس‌ها و ابزارهای اتصال، مجموعه‌ای از امکانات نرم‌افزاری و خدمات آنلاین را در اختیار کاربران قرار می‌دهد. تلاش ما ارائه اطلاعات روشن، مسیر خرید ساده و پاسخ‌گویی از راه‌های ارتباطی رسمی است.</p>
+<div class="cards">
+<div class="card"><div class="icon">◎</div><div><h3>شفافیت در انتخاب</h3><p>مشخصات و قیمت بسته‌ها پیش از سفارش نمایش داده می‌شود. برای جزئیات فنی هر سرویس، پیش از خرید از پشتیبانی سؤال کن.</p></div></div>
+<div class="card"><div class="icon">♧</div><div><h3>ارتباط از مسیر رسمی</h3><p>اطلاعیه‌ها از کانال رسمی و پیگیری سفارش‌ها از ربات و پشتیبانی معرفی‌شده در همین سایت انجام می‌شود.</p></div></div>
+<div class="card"><div class="icon">↻</div><div><h3>بهبود مستمر</h3><p>نسخه برنامه و اطلاعات سرویس‌ها ممکن است به‌روزرسانی شوند؛ آخرین اطلاعیه‌ها را از کانال رسمی دنبال کن.</p></div></div>
+</div>
+</section>
+<section id="guide">
+<h2>راهنمای شروع سریع</h2>
+<p class="section-sub">برای شروع استفاده از KianNet</p>
+<div class="cards">
+<div class="card"><div class="icon">۱</div><div><h3>دانلود برنامه</h3><p>فایل APK را از دکمه دانلود همین سایت دریافت و روی دستگاه اندرویدی نصب کن. فقط از لینک رسمی KianNet استفاده کن.</p></div></div>
+<div class="card"><div class="icon">۲</div><div><h3>بررسی سرورها</h3><p>پس از بازکردن برنامه، فهرست کانفیگ‌ها و پوشه‌های موجود را ببین. برای مقایسه پاسخ‌گویی سرورها از گزینه Ping استفاده کن.</p></div></div>
+<div class="card"><div class="icon">۳</div><div><h3>استفاده از بخش رایگان</h3><p>وارد پوشه KianNet Free شو و سهمیه روزانه ۷۰ دقیقه‌ای را طبق زمان‌بندی توضیح‌داده‌شده در بخش رایگان استفاده کن.</p></div></div>
+<div class="card"><div class="icon">۴</div><div><h3>خرید یا دریافت راهنمایی</h3><p>برای تهیه بسته‌ها از ربات رسمی اقدام کن. اگر درباره نوع سرویس یا سازگاری آن سؤال داری، قبل از سفارش با پشتیبانی هماهنگ کن.</p></div></div>
+</div>
+</section>
+<section id="updates">
+<h2>نسخه و اطلاعیه‌ها</h2>
+<div class="contact">
+<p><strong class="orange">آخرین نسخه معرفی‌شده: KianNet VPN 2.4.4</strong></p>
+<p>برای دریافت نسخه منتشرشده از دکمه دانلود بالای سایت استفاده کن. اطلاعیه‌های نسخه‌های جدید، تغییرات و خبرهای سرویس در کانال رسمی منتشر می‌شوند.</p>
+<div class="buttons"><a class="button primary" href="https://t.me/kian_Net1">مشاهده اطلاعیه‌ها</a><a class="button secondary" href="https://github.com/KianNet3/KianNet-Website/releases">تاریخچه نسخه‌ها</a></div>
+</div>
+</section>
+<section id="faq">
+<h2>سؤالات پرتکرار</h2>
+<div class="cards">
+<div class="card"><div><h3>آیا استفاده از KianNet Free هزینه دارد؟</h3><p>بخش رایگان برنامه بدون هزینه ارائه می‌شود و سهمیه آن روزانه ۷۰ دقیقه اتصال با حجم نامحدود است.</p></div></div>
+<div class="card"><div><h3>سهمیه رایگان چگونه محاسبه می‌شود؟</h3><p>۴۰ دقیقه برای اتصال اول و ۳۰ دقیقه برای اتصال دوم در نظر گرفته شده است. سهمیه هر شب ساعت ۰۰:۰۰ تمدید می‌شود و منتقل نمی‌شود.</p></div></div>
+<div class="card"><div><h3>چرا نتیجه Ping سرورها متفاوت است؟</h3><p>وضعیت شبکه و مسیر ارتباطی تغییر می‌کند. تست Ping فقط زمان پاسخ‌گویی را نشان می‌دهد و سرعت یا پایداری نهایی را تضمین نمی‌کند.</p></div></div>
+<div class="card"><div><h3>چطور بسته اینترنتی بخرم؟</h3><p>روی دکمه خرید هر بسته بزن تا ربات رسمی KianNet باز شود و مراحل سفارش را دنبال کنی.</p></div></div>
+<div class="card"><div><h3>اگر برنامه یا سرویس کار نکرد چه کنم؟</h3><p>نسخه برنامه و اتصال اینترنت را بررسی کن و سپس با توضیح مشکل از طریق پشتیبانی رسمی پیام بده.</p></div></div>
+<div class="card"><div><h3>از کجا نسخه جدید را دریافت کنم؟</h3><p>لینک دانلود همین سایت و اطلاعیه‌های کانال رسمی، مسیرهای معرفی‌شده برای دریافت نسخه و خبرهای جدید هستند.</p></div></div>
+</div>
+</section>
+<section id="terms">
+<h2>نکات مهم پیش از سفارش</h2>
+<div class="contact">
+<p>پیش از پرداخت، حجم، مدت اعتبار، نوع سرویس و شرایط استفاده را در ربات فروش بررسی کن. شرایط بسته‌ها و سرویس‌های اختصاصی ممکن است با یکدیگر متفاوت باشد.</p>
+<p>نتیجه اتصال به شرایط اینترنت، دستگاه، موقعیت شبکه و سرور انتخابی وابسته است؛ بنابراین سرعت یا دسترس‌پذیری ثابت برای همه کاربران تضمین نمی‌شود.</p>
+<p>برای پرسش درباره سفارش، تمدید، تغییر سرویس یا پیگیری مشکل، فقط از راه‌های ارتباطی رسمی درج‌شده در این سایت استفاده کن. از ارسال اطلاعات حساس حساب یا کدهای ورود برای دیگران خودداری کن.</p>
+</div>
+</section>
+
 <section id="contact">
 <div class="contact">
 <h2>ارتباط با KianNet</h2>
@@ -135,7 +183,7 @@ footer .logo{justify-content:center}
 </main>
 <footer>
 <div class="logo"><span class="logo-icon">K</span><span>KianNet</span></div>
-<p><a href="https://t.me/kian_Net1">تلگرام KianNet</a></p>
+<p><a href="https://t.me/kian_Net1">تلگرام KianNet</a> · <a href="#about">درباره ما</a> · <a href="#terms">نکات سفارش</a> · <a href="#faq">سؤالات پرتکرار</a></p>
 <p>© KianNet - All Rights Reserved</p>
 </footer>
 </div>
