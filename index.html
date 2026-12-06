@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080808">
-<meta name="description" content="وب‌سایت رسمی KianNet؛ معرفی برنامه، امکانات و سرویس‌های کیان‌نت.">
+<meta name="description" content="وب‌سایت رسمی KianNet؛ معرفی برنامه، امکانات، سرورها، پوشه رایگان و سرویس‌های کیان‌نت.">
 <meta name="google-site-verification" content="7huqZeFsnlW40GcjDjAaw6dvQdni8MneMTkRWIvNNT4" />
 <title>KianNet | کیان‌نت</title>
 <style>
@@ -31,17 +31,22 @@ h1{font-size:clamp(42px,8vw,76px);line-height:1.35;margin:22px 0}
 .secondary{background:#171717}
 .download{display:flex;flex-direction:column;min-width:min(330px,90vw);padding:15px 30px;font-size:22px;box-shadow:0 8px 35px #ff850033}
 .download small{font-size:11px;font-weight:normal;line-height:1.8}
-section{padding:38px 0}
+section{padding:42px 0}
 h2{text-align:center;font-size:29px;margin:0 0 25px}
-.section-sub{text-align:center;color:var(--muted);margin:-15px 0 25px;font-size:14px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
-.card .icon{font-size:29px;color:var(--orange)}
-.card h3{margin:4px 0}
-.card p{color:var(--muted);font-size:14px;margin:4px 0}
-.free{background:linear-gradient(120deg,#291700,#111);border:1px solid #704000;border-radius:20px;padding:28px;text-align:center}
+.section-sub{text-align:center;color:var(--muted);margin:-15px 0 28px;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:23px;display:flex;gap:15px;align-items:flex-start}
+.card .icon{flex:0 0 48px;display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#2a1908;color:var(--orange);font-size:25px}
+.card h3{margin:0 0 5px;font-size:17px}
+.card p{color:var(--muted);font-size:13px;line-height:2;margin:0}
+.feature-intro{max-width:800px;margin:0 auto 28px;text-align:center;color:#ccc;font-size:14px}
+.free{background:linear-gradient(120deg,#291700,#111);border:1px solid #704000;border-radius:20px;padding:30px;text-align:center}
 .free strong{color:var(--orange);font-size:27px}
 .free p{margin:6px 0;color:#ddd}
+.free-details{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.free-detail{background:#0d0d0d;border:1px solid #513000;border-radius:14px;padding:13px}
+.free-detail b{display:block;color:var(--orange);font-size:19px}
+.free-detail span{font-size:12px;color:#bbb}
 .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .price{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
 .price b{display:block;font-size:23px;color:var(--orange)}
@@ -51,7 +56,7 @@ h2{text-align:center;font-size:29px;margin:0 0 25px}
 .contact{background:#111;border:1px solid var(--line);border-radius:18px;padding:25px;text-align:center}
 footer{text-align:center;border-top:1px solid var(--line);padding:28px 0;color:#999;margin-top:30px}
 footer .logo{justify-content:center}
-@media(max-width:700px){nav{gap:11px;font-size:11px}.cards,.prices{grid-template-columns:1fr}.hero{padding:58px 4px 45px}h2{font-size:25px}}
+@media(max-width:700px){nav{gap:11px;font-size:11px}.cards,.prices{grid-template-columns:1fr}.free-details{grid-template-columns:1fr}.hero{padding:58px 4px 45px}h2{font-size:25px}.card{padding:18px}}
 </style>
 </head>
 <body>
@@ -64,7 +69,7 @@ footer .logo{justify-content:center}
 <section class="hero">
 <span class="tag">وب‌سایت رسمی KianNet</span>
 <h1>اتصال هوشمندتر،<br><span class="orange">با KianNet</span></h1>
-<p>با اپلیکیشن KianNet به مجموعه‌ای از کانفیگ‌ها و سرورها دسترسی داشته باش، پینگ بگیر و گزینه مناسب‌تر را انتخاب کن.</p>
+<p>با اپلیکیشن KianNet به مجموعه‌ای متنوع از کانفیگ‌ها و سرورها دسترسی داشته باش، وضعیت اتصال را بررسی کن و با تست پینگ، سرور مناسب‌تری برای شرایط اینترنت خودت انتخاب کن.</p>
 <div class="buttons">
 <a class="button primary download" href="https://github.com/KianNet3/KianNet-Website/releases/download/untagged-6ea01669f2de93a4490e/KianNet.VPN.apk" download>دانلود برنامه KianNet<small>دریافت مستقیم آخرین نسخه APK</small></a>
 <a class="button secondary" href="#features">مشاهده امکانات</a>
@@ -72,11 +77,18 @@ footer .logo{justify-content:center}
 </section>
 <section id="features">
 <h2>امکانات KianNet VPN</h2>
-<p class="section-sub">ابزارهای کاربردی، در یک محیط ساده و اختصاصی</p>
+<p class="section-sub">بیشتر از یک اتصال ساده؛ ابزارهای متنوع برای دسترسی و انتخاب بهتر</p>
+<p class="feature-intro">در KianNet تلاش شده دسترسی به سرورها، بررسی کیفیت اتصال و استفاده از کانفیگ‌ها در یک محیط ساده و یکپارچه انجام شود. با بخش‌های مختلف برنامه آشنا شو:</p>
 <div class="cards">
-<div class="card"><div class="icon">◈</div><h3>مجموعه سرورها</h3><p>دسترسی به کانفیگ‌ها و سرورهای متنوع در برنامه.</p></div>
-<div class="card"><div class="icon">⌁</div><h3>بررسی Ping</h3><p>با قابلیت Ping سرورها را بررسی و گزینه مناسب را انتخاب کن.</p></div>
-<div class="card"><div class="icon">◎</div><h3>رابط اختصاصی</h3><p>طراحی ساده و دسترسی سریع به بخش‌های مختلف برنامه.</p></div>
+<div class="card"><div class="icon">◈</div><div><h3>مجموعه متنوع کانفیگ‌ها و سرورها</h3><p>در برنامه به مجموعه‌ای از کانفیگ‌ها و سرورهای متنوع دسترسی داری. می‌توانی میان گزینه‌های موجود جابه‌جا شوی و با توجه به وضعیت اینترنت و نتیجه تست، گزینه مناسب خودت را پیدا کنی.</p></div></div>
+<div class="card"><div class="icon">⌁</div><div><h3>تست پینگ و بررسی سرعت پاسخ‌گویی</h3><p>با قابلیت Ping وضعیت پاسخ‌گویی سرورها را بررسی کن. نتیجه تست کمک می‌کند سرورهایی را که در همان لحظه پاسخ‌گویی بهتری دارند راحت‌تر تشخیص بدهی؛ البته پینگ پایین به‌تنهایی تضمین‌کننده سرعت یا پایداری نیست.</p></div></div>
+<div class="card"><div class="icon">▣</div><div><h3>پوشه اختصاصی KianNet</h3><p>کانفیگ‌های رایگان در پوشه مشخص KianNet Free قرار می‌گیرند تا از کانفیگ‌های دیگر برنامه جدا باشند و دسترسی به بخش رایگان ساده‌تر شود.</p></div></div>
+<div class="card"><div class="icon">⟳</div><div><h3>به‌روزرسانی خودکار فهرست رایگان</h3><p>فهرست کانفیگ‌های پوشه رایگان از منبع آنلاین دریافت و به‌صورت دوره‌ای تازه‌سازی می‌شود؛ بنابراین برای دریافت فهرست جدید، نیازی به واردکردن دستی نشانی سرورها نیست.</p></div></div>
+<div class="card"><div class="icon">⇄</div><div><h3>انتخاب و جابه‌جایی بین کانفیگ‌ها</h3><p>می‌توانی کانفیگ‌های در دسترس را بررسی کنی، تست بگیری و در صورت نیاز گزینه دیگری را امتحان کنی. شرایط شبکه ممکن است تغییر کند، پس بهترین گزینه هم می‌تواند در زمان‌های مختلف متفاوت باشد.</p></div></div>
+<div class="card"><div class="icon">◉</div><div><h3>محیط ساده و دسترسی آسان</h3><p>بخش‌های برنامه با هدف استفاده راحت‌تر کنار هم قرار گرفته‌اند تا پیدا کردن پوشه‌ها، مشاهده کانفیگ‌ها و انجام تست‌ها بدون سردرگمی انجام شود.</p></div></div>
+<div class="card"><div class="icon">∞</div><div><h3>استفاده از بخش رایگان با حجم نامحدود</h3><p>در پوشه رایگان KianNet، سهمیه روزانه بر اساس مدت اتصال محاسبه می‌شود، نه حجم مصرفی. جزئیات زمان اتصال و نحوه تمدید سهمیه در بخش KianNet Free توضیح داده شده است.</p></div></div>
+<div class="card"><div class="icon">↗</div><div><h3>دسترسی به سرویس‌های اختصاصی</h3><p>در کنار بخش رایگان، امکان سفارش سرویس‌هایی مانند سرور اختصاصی، تونل و IP ثابت از طریق ربات رسمی KianNet فراهم است. جزئیات هر سرویس را می‌توانی پیش از سفارش از پشتیبانی بپرسی.</p></div></div>
+<div class="card"><div class="icon">☏</div><div><h3>پشتیبانی و راهنمایی</h3><p>اگر برای نصب برنامه، انتخاب سرویس یا استفاده از امکانات سؤال داشتی، از طریق پشتیبانی رسمی پیام بده. برای آشنایی با اطلاعیه‌ها و نسخه‌های جدید هم کانال رسمی KianNet در دسترس است.</p></div></div>
 </div>
 </section>
 <section id="free">
@@ -85,7 +97,13 @@ footer .logo{justify-content:center}
 <p>حدود ۱۱۸۰ کانفیگ و سرور در پوشه رایگان برنامه</p>
 <p><b>۷۰ دقیقه اتصال روزانه</b> با حجم کاملاً نامحدود</p>
 <p>۴۰ دقیقه اتصال اول + ۳۰ دقیقه اتصال دوم</p>
-<p>تمدید سهمیه هر شب ساعت ۰۰:۰۰</p>
+<p>پس از پایان ۴۰ دقیقه اول، اتصال خودکار قطع می‌شود و ۳۰ دقیقه باقی‌مانده برای اتصال دوم در نظر گرفته شده است.</p>
+<p>سهمیه هر شب ساعت ۰۰:۰۰ به‌صورت خودکار تمدید می‌شود و زمان استفاده‌نشده به روز بعد منتقل نمی‌شود.</p>
+<div class="free-details">
+<div class="free-detail"><b>۴۰ دقیقه</b><span>اتصال اول روزانه</span></div>
+<div class="free-detail"><b>۳۰ دقیقه</b><span>اتصال دوم روزانه</span></div>
+<div class="free-detail"><b>نامحدود</b><span>حجم مصرفی در زمان اتصال</span></div>
+</div>
 </div>
 </section>
 <section id="plans">
