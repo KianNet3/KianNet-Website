@@ -62,6 +62,24 @@ footer .logo{justify-content:center}
 @media(max-width:850px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.prices{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:600px){nav{gap:7px;font-size:9px}.logo{font-size:19px}.logo-icon{width:36px;height:36px;font-size:23px}.cards{grid-template-columns:1fr}.prices{grid-template-columns:repeat(2,minmax(0,1fr))}.free-details{grid-template-columns:repeat(3,1fr)}.hero{padding:27px 4px 20px}h2{font-size:21px}.card{padding:10px}.download{font-size:19px}.free{padding:13px}.free-detail{padding:8px 5px}.free-detail b{font-size:16px}}
 .card:hover,.price:hover{border-color:#704000;transform:translateY(-2px)}
+
+/* Compact usage guide below the app download */
+.usage-guide{max-width:760px;margin:0 auto;padding:0 0 4px}
+.usage-guide details{background:linear-gradient(135deg,#1b1208,#111);border:1px solid #704000;border-radius:14px;overflow:hidden;box-shadow:0 8px 28px #ff850018}
+.usage-guide summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;color:var(--orange);font-size:13px;font-weight:bold}
+.usage-guide summary::-webkit-details-marker{display:none}
+.usage-guide summary:after{content:"＋";font-size:18px;color:var(--orange);line-height:1}
+.usage-guide details[open] summary:after{content:"−"}
+.usage-guide .guide-hint{display:block;color:#aaa;font-size:10px;font-weight:normal;margin-top:1px}
+.usage-guide .guide-content{padding:0 14px 13px;border-top:1px solid #392713}
+.usage-guide .guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding-top:10px}
+.usage-guide .guide-part{background:#0d0d0d;border:1px solid #292018;border-radius:10px;padding:10px}
+.usage-guide h3{font-size:12px;color:var(--orange);margin:0 0 5px}
+.usage-guide ol{margin:0;padding-right:17px;color:#e5e5e5;font-size:10.5px;line-height:1.9}
+.usage-guide p{margin:6px 0 0;color:#aaa;font-size:10px;line-height:1.8}
+.usage-guide .guide-note{margin-top:8px;padding:7px 9px;background:#211606;border-radius:8px;color:#e9d4b9;font-size:10px}
+@media(max-width:600px){.usage-guide{width:100%}.usage-guide summary{padding:10px 12px}.usage-guide .guide-content{padding:0 10px 10px}.usage-guide .guide-grid{grid-template-columns:1fr;gap:7px}.usage-guide .guide-part{padding:9px}.usage-guide ol{font-size:10px}}
+
 </style>
 </head>
 <body>
@@ -80,6 +98,37 @@ footer .logo{justify-content:center}
 <a class="button secondary" href="#features">مشاهده امکانات</a>
 </div>
 </section>
+
+<section class="usage-guide" id="guide" aria-label="راهنمای استفاده از KianNet VPN">
+<details>
+<summary><span>📖 راهنمای استفاده از KianNet VPN<span class="guide-hint">آموزش کوتاه سرویس رایگان و اختصاصی</span></span></summary>
+<div class="guide-content">
+<div class="guide-grid">
+<div class="guide-part">
+<h3>🆓 سرویس رایگان</h3>
+<ol>
+<li>وارد برنامه شوید.</li>
+<li>پوشه KianNet را باز کنید.</li>
+<li>روی Ping بزنید تا سرورها بررسی شوند.</li>
+<li>سرور مناسب را انتخاب و Connect کنید.</li>
+</ol>
+<p>⏱️ سهمیه روزانه: ۷۰ دقیقه (۴۰ دقیقه اتصال اول + ۳۰ دقیقه اتصال دوم) با حجم کاملاً نامحدود. سهمیه هر شب ساعت ۰۰:۰۰ تمدید می‌شود.</p>
+</div>
+<div class="guide-part">
+<h3>👑 سرویس اختصاصی</h3>
+<ol>
+<li>کانفیگ اختصاصی خود را دریافت کنید.</li>
+<li>کانفیگ را وارد KianNet VPN کنید.</li>
+<li>سرور را انتخاب و متصل شوید.</li>
+</ol>
+<p>کانفیگ‌های اختصاصی در کلاینت‌های سازگار مانند V2Ray و Victory نیز قابل استفاده هستند.</p>
+</div>
+</div>
+<div class="guide-note">⚡ برای انتخاب سرور مناسب‌تر از قابلیت Ping استفاده کنید.</div>
+</div>
+</details>
+</section>
+
 <section id="features">
 <h2>امکانات KianNet VPN</h2>
 <p class="section-sub">بیشتر از یک اتصال ساده؛ ابزارهای متنوع برای دسترسی و انتخاب بهتر</p>
@@ -135,16 +184,6 @@ footer .logo{justify-content:center}
 <div class="card"><div class="icon">◎</div><div><h3>شفافیت در انتخاب</h3><p>مشخصات و قیمت بسته‌ها پیش از سفارش نمایش داده می‌شود. برای جزئیات فنی هر سرویس، پیش از خرید از پشتیبانی سؤال کن.</p></div></div>
 <div class="card"><div class="icon">♧</div><div><h3>ارتباط از مسیر رسمی</h3><p>اطلاعیه‌ها از کانال رسمی و پیگیری سفارش‌ها از ربات و پشتیبانی معرفی‌شده در همین سایت انجام می‌شود.</p></div></div>
 <div class="card"><div class="icon">↻</div><div><h3>بهبود مستمر</h3><p>نسخه برنامه و اطلاعات سرویس‌ها ممکن است به‌روزرسانی شوند؛ آخرین اطلاعیه‌ها را از کانال رسمی دنبال کن.</p></div></div>
-</div>
-</section>
-<section id="guide">
-<h2>راهنمای شروع سریع</h2>
-<p class="section-sub">برای شروع استفاده از KianNet</p>
-<div class="cards">
-<div class="card"><div class="icon">۱</div><div><h3>دانلود برنامه</h3><p>فایل APK را از دکمه دانلود همین سایت دریافت و روی دستگاه اندرویدی نصب کن. فقط از لینک رسمی KianNet استفاده کن.</p></div></div>
-<div class="card"><div class="icon">۲</div><div><h3>بررسی سرورها</h3><p>پس از بازکردن برنامه، فهرست کانفیگ‌ها و پوشه‌های موجود را ببین. برای مقایسه پاسخ‌گویی سرورها از گزینه Ping استفاده کن.</p></div></div>
-<div class="card"><div class="icon">۳</div><div><h3>استفاده از بخش رایگان</h3><p>وارد پوشه KianNet Free شو و سهمیه روزانه ۷۰ دقیقه‌ای را طبق زمان‌بندی توضیح‌داده‌شده در بخش رایگان استفاده کن.</p></div></div>
-<div class="card"><div class="icon">۴</div><div><h3>خرید یا دریافت راهنمایی</h3><p>برای تهیه بسته‌ها از ربات رسمی اقدام کن. اگر درباره نوع سرویس یا سازگاری آن سؤال داری، قبل از سفارش با پشتیبانی هماهنگ کن.</p></div></div>
 </div>
 </section>
 <section id="updates">
