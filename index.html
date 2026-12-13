@@ -35,10 +35,10 @@
 }
 </script>
 <style>
-:root{--bg:#080808;--panel:#121212;--orange:#ff8500;--white:#f5f5f5;--muted:#aaa;--line:#252525}
+:root{--bg:#080808;--panel:#121212;--orange:#438dff;--purple:#9b75ff;--white:#f5f5f5;--muted:#aaa;--line:#252525}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(ellipse at 50% -18%,#261506 0,transparent 43%),var(--bg);color:var(--white);font-family:Tahoma,Arial,sans-serif;line-height:1.75}
+body{margin:0;background:radial-gradient(ellipse at 50% -18%,#171a3d 0,transparent 43%),var(--bg);color:var(--white);font-family:Tahoma,Arial,sans-serif;line-height:1.75}
 a{color:inherit;text-decoration:none}
 .container{width:min(1100px,92%);margin:auto}
 header{display:flex;align-items:center;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--line)}
@@ -47,37 +47,37 @@ header{display:flex;align-items:center;justify-content:space-between;padding:7px
 nav{display:flex;gap:14px;font-size:12px;color:#ddd;flex-wrap:wrap}
 nav a:hover,footer a:hover{color:var(--orange)}
 .hero{text-align:center;padding:23px 8px 18px}
-.tag{display:inline-block;border:1px solid #704000;color:var(--orange);border-radius:30px;padding:3px 15px;font-size:13px}
+.tag{display:inline-block;border:1px solid #315b9c;color:var(--orange);border-radius:30px;padding:3px 15px;font-size:13px}
 h1{font-size:clamp(34px,6.5vw,60px);line-height:1.22;margin:10px 0}
 .orange{color:var(--orange)}
 .hero p{max-width:690px;margin:0 auto 14px;color:#bbb;font-size:14px}
 .buttons{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}
 .button{display:inline-flex;align-items:center;justify-content:center;border-radius:13px;padding:11px 22px;border:1px solid #444;font-weight:bold;transition:.2s}
 .button:hover{transform:translateY(-2px)}
-.primary{background:var(--orange);color:#080808;border-color:var(--orange)}
+.primary{background:linear-gradient(110deg,#438dff,#9b75ff);color:#080808;border-color:#438dff}
 .secondary{background:#171717}
-.download{display:flex;flex-direction:column;min-width:min(330px,90vw);padding:13px 26px;font-size:21px;box-shadow:0 7px 28px #ff850038}
+.download{display:flex;flex-direction:column;min-width:min(330px,90vw);padding:13px 26px;font-size:21px;box-shadow:0 7px 28px #438dff38}
 .download small{font-size:11px;font-weight:normal;line-height:1.8}
 section{padding:12px 0}
 h2{text-align:center;font-size:23px;margin:0 0 8px}
 .section-sub{text-align:center;color:var(--muted);margin:-6px 0 13px;font-size:12px}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .card{background:linear-gradient(145deg,#151515,#101010);border:1px solid var(--line);border-radius:12px;padding:9px;display:flex;gap:8px;align-items:flex-start;transition:border-color .2s,transform .2s}
-.card .icon{flex:0 0 36px;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#2a1908;color:var(--orange);font-size:20px}
+.card .icon{flex:0 0 36px;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#182b50;color:var(--orange);font-size:20px}
 .card h3{margin:0 0 3px;font-size:14px;line-height:1.55}
 .card p{color:var(--muted);font-size:10.5px;line-height:1.6;margin:0}
 .feature-intro{max-width:800px;margin:0 auto 12px;text-align:center;color:#ccc;font-size:12px}
-.free{background:linear-gradient(120deg,#291700,#111);border:1px solid #704000;border-radius:14px;padding:13px;text-align:center;box-shadow:inset 0 0 30px #ff85000b}
+.free{background:linear-gradient(120deg,#291700,#111);border:1px solid #315b9c;border-radius:14px;padding:13px;text-align:center;box-shadow:inset 0 0 30px #438dff0b}
 .free strong{color:var(--orange);font-size:27px}
 .free p{margin:4px 0;color:#ddd;font-size:13px}
 .free-details{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
-.free-detail{background:#0d0d0d;border:1px solid #513000;border-radius:10px;padding:7px}
+.free-detail{background:#0d0d0d;border:1px solid #263c70;border-radius:10px;padding:7px}
 .free-detail b{display:block;color:var(--orange);font-size:19px}
 .free-detail span{font-size:12px;color:#bbb}
 .prices{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
 .test-account{text-align:center;margin:0 auto 12px}
-.test-button{min-width:min(340px,92vw);padding:12px 22px;background:linear-gradient(135deg,#ff9a1a,#ff8500);border:0;color:#080808;font-size:16px;box-shadow:0 6px 24px #ff850044}
-.test-button:hover{box-shadow:0 8px 30px #ff850066}
+.test-button{min-width:min(340px,92vw);padding:12px 22px;background:linear-gradient(135deg,#9b75ff,#438dff);border:0;color:#080808;font-size:16px;box-shadow:0 6px 24px #438dff44}
+.test-button:hover{box-shadow:0 8px 30px #438dff66}
 .price{background:linear-gradient(145deg,#151515,#101010);border:1px solid var(--line);border-radius:11px;padding:8px;text-align:center;transition:border-color .2s,transform .2s}
 .price b{display:block;font-size:23px;color:var(--orange)}
 .price span{color:#bbb;font-size:13px}
@@ -88,17 +88,17 @@ footer{text-align:center;border-top:1px solid var(--line);padding:14px 0;color:#
 footer .logo{justify-content:center}
 @media(max-width:850px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.prices{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:600px){nav{gap:7px;font-size:9px}.logo{font-size:19px}.logo-icon{width:36px;height:36px;font-size:23px}.cards{grid-template-columns:1fr}.prices{grid-template-columns:repeat(2,minmax(0,1fr))}.free-details{grid-template-columns:repeat(3,1fr)}.hero{padding:27px 4px 20px}h2{font-size:21px}.card{padding:10px}.download{font-size:19px}.free{padding:13px}.free-detail{padding:8px 5px}.free-detail b{font-size:16px}}
-.card:hover,.price:hover{border-color:#704000;transform:translateY(-2px)}
+.card:hover,.price:hover{border-color:#315b9c;transform:translateY(-2px)}
 
 /* Compact usage guide below the app download */
 .usage-guide{max-width:760px;margin:0 auto;padding:0 0 4px}
-.usage-guide details{background:linear-gradient(135deg,#1b1208,#111);border:1px solid #704000;border-radius:14px;overflow:hidden;box-shadow:0 8px 28px #ff850018}
+.usage-guide details{background:linear-gradient(135deg,#151a38,#111);border:1px solid #315b9c;border-radius:14px;overflow:hidden;box-shadow:0 8px 28px #438dff18}
 .usage-guide summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;color:var(--orange);font-size:13px;font-weight:bold}
 .usage-guide summary::-webkit-details-marker{display:none}
 .usage-guide summary:after{content:"＋";font-size:18px;color:var(--orange);line-height:1}
 .usage-guide details[open] summary:after{content:"−"}
 .usage-guide .guide-hint{display:block;color:#aaa;font-size:10px;font-weight:normal;margin-top:1px}
-.usage-guide .guide-content{padding:0 14px 13px;border-top:1px solid #392713}
+.usage-guide .guide-content{padding:0 14px 13px;border-top:1px solid #252d55}
 .usage-guide .guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding-top:10px}
 .usage-guide .guide-part{background:#0d0d0d;border:1px solid #292018;border-radius:10px;padding:10px}
 .usage-guide h3{font-size:12px;color:var(--orange);margin:0 0 5px}
@@ -203,14 +203,15 @@ footer .logo{justify-content:center}
 <p class="section-sub">برای خرید یا دریافت راهنمایی، وارد ربات رسمی شوید.</p>
 <div class="test-account"><a class="button test-button" href="https://t.me/KianNet3bot">🎁 دریافت اکانت تست رایگان</a></div>
 <div class="prices">
-<div class="price"><b>۳ گیگابایت</b><span>۲۲٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
-<div class="price"><b>۵ گیگابایت</b><span>۳۳٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
-<div class="price"><b>۱۰ گیگابایت</b><span>۶۵٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
-<div class="price"><b>۱۵ گیگابایت</b><span>۹۵٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
-<div class="price"><b>۲۰ گیگابایت</b><span>۱۳۰٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
-<div class="price"><b>۳۰ گیگابایت</b><span>۱۹۵٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
-<div class="price"><b>۵۰ گیگابایت</b><span>۳۲۰٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
-<div class="price"><b>۱۰۰ گیگابایت</b><span>۶۵۰٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۳ گیگابایت</b><span>۲۱٬۶۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۵ گیگابایت</b><span>۳۶٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۱۰ گیگابایت</b><span>۷۲٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۱۵ گیگابایت</b><span>۱۰۸٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۲۰ گیگابایت</b><span>۱۴۴٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۳۰ گیگابایت</b><span>۲۱۶٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۴۰ گیگابایت</b><span>۲۸۸٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۵۰ گیگابایت</b><span>۳۶۰٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۱۰۰ گیگابایت</b><span>۷۲۰٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
 </div>
 <p class="note">جزئیات و موجودی سرویس‌ها از طریق ربات فروش اعلام می‌شود.</p>
 </section>
