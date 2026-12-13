@@ -302,9 +302,9 @@ footer .logo{justify-content:center}
   <div class="invoice-row"><span>قیمت هر گیگابایت</span><b>۷٬۲۰۰ تومان</b></div>
   <div class="invoice-row"><span>مبلغ قابل پرداخت</span><b class="invoice-total" id="invoiceAmount">—</b></div>
   <div class="card-info">
-   <small>واریز کارت‌به‌کارت به نام مدیر فروشگاه</small>
-   <strong>شماره کارت هنوز ثبت نشده</strong>
-   <small>پس از واردکردن شماره کارت، این بخش آماده پرداخت می‌شود.</small>
+   <small>واریز کارت‌به‌کارت به شماره کارت مقصد</small>
+   <strong>6219861440314028</strong>
+   <small>لطفاً مبلغ دقیق درج‌شده در فاکتور را واریز کن.</small>
   </div>
   <label class="receipt-label" for="receiptFile">تصویر رسید پرداخت را انتخاب کن</label>
   <input class="receipt-file" id="receiptFile" type="file" accept="image/*,.pdf">
@@ -338,7 +338,7 @@ footer .logo{justify-content:center}
  overlay.addEventListener('click',e=>{if(e.target===overlay)close()});
  document.getElementById('sendReceipt').addEventListener('click',()=>{
    statusEl.textContent=fileEl.files.length
-    ?'ظاهر فاکتور و انتخاب رسید آماده است؛ برای ارسال واقعی به ربات، باید سرویس امن سمت سرور (Worker) متصل و شماره کارت ثبت شود.'
+    ?'ظاهر فاکتور و انتخاب رسید آماده است؛ برای ارسال واقعی به ربات، باید سرویس امن سمت سرور (Worker) متصل شود.'
     :'لطفاً ابتدا تصویر یا فایل رسید پرداخت را انتخاب کن.';
    statusEl.classList.add('show');
  });
