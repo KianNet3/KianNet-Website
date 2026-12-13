@@ -112,6 +112,27 @@ footer .logo{justify-content:center}
 
 @media(max-width:600px){.usage-guide{width:100%}.usage-guide summary{padding:10px 12px}.usage-guide .guide-content{padding:0 10px 10px}.usage-guide .guide-grid{grid-template-columns:1fr;gap:7px}.usage-guide .guide-part{padding:9px}.usage-guide ol{font-size:10px}}
 
+
+/* KianNet order & receipt flow */
+.buy-plan{font:inherit;cursor:pointer}
+.order-overlay{position:fixed;inset:0;background:#000c;z-index:9999;display:none;align-items:center;justify-content:center;padding:14px}
+.order-overlay.show{display:flex}
+.order-box{width:min(470px,100%);max-height:92vh;overflow:auto;background:#111827;border:1px solid #315b9c;border-radius:20px;padding:18px;box-shadow:0 20px 70px #000b}
+.order-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.order-head h2{margin:0;color:#fff;font-size:20px}
+.order-close{border:0;background:#252b3b;color:#fff;border-radius:10px;width:36px;height:36px;font-size:22px;cursor:pointer}
+.invoice-row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #ffffff18;font-size:14px}
+.invoice-total{font-size:18px;color:#80b5ff;font-weight:bold}
+.card-info{background:#0b1020;border:1px dashed #5485d8;border-radius:13px;padding:13px;margin:14px 0;text-align:center}
+.card-info strong{display:block;font-size:17px;color:#fff;direction:ltr;letter-spacing:1px}
+.card-info small{color:#aebbd3}
+.receipt-label{display:block;margin:12px 0 7px;font-size:13px;color:#ddd}
+.receipt-file{width:100%;padding:12px;background:#0b1020;border:1px solid #39445c;border-radius:11px;color:#ddd}
+.receipt-send{width:100%;margin-top:13px;border:0;cursor:pointer;font:inherit}
+.order-hint{font-size:11px;color:#aebbd3;text-align:center;margin:10px 0 0}
+.order-status{display:none;margin-top:10px;padding:10px;border-radius:10px;background:#382b12;color:#ffe0a3;font-size:12px}
+.order-status.show{display:block}
+
 </style>
 </head>
 <body>
@@ -133,20 +154,20 @@ footer .logo{justify-content:center}
 
 <section id="plans">
 <h2>تعرفه سرویس‌های KianNet</h2>
-<p class="section-sub">برای خرید یا دریافت راهنمایی، وارد ربات رسمی شوید.</p>
+<p class="section-sub">حجم دلخواهت را انتخاب کن؛ فاکتور قبل از پرداخت نمایش داده می‌شود.</p>
 <div class="test-account"><a class="button test-button" href="https://t.me/KianNet3bot">🎁 دریافت اکانت تست رایگان</a></div>
 <div class="prices">
-<div class="price"><b>۳ گیگابایت</b><span>۲۱٬۶۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
-<div class="price"><b>۵ گیگابایت</b><span>۳۶٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
-<div class="price"><b>۱۰ گیگابایت</b><span>۷۲٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
-<div class="price"><b>۱۵ گیگابایت</b><span>۱۰۸٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
-<div class="price"><b>۲۰ گیگابایت</b><span>۱۴۴٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
-<div class="price"><b>۳۰ گیگابایت</b><span>۲۱۶٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
-<div class="price"><b>۴۰ گیگابایت</b><span>۲۸۸٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
-<div class="price"><b>۵۰ گیگابایت</b><span>۳۶۰٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
-<div class="price"><b>۱۰۰ گیگابایت</b><span>۷۲۰٬۰۰۰ تومان</span><a class="button primary" href="https://t.me/KianNet3bot">خرید از ربات</a></div>
+<div class="price"><b>۳ گیگابایت</b><span>۲۱٬۶۰۰ تومان</span><button class="button primary buy-plan" type="button">انتخاب و خرید</button></div>
+<div class="price"><b>۵ گیگابایت</b><span>۳۶٬۰۰۰ تومان</span><button class="button primary buy-plan" type="button">انتخاب و خرید</button></div>
+<div class="price"><b>۱۰ گیگابایت</b><span>۷۲٬۰۰۰ تومان</span><button class="button primary buy-plan" type="button">انتخاب و خرید</button></div>
+<div class="price"><b>۱۵ گیگابایت</b><span>۱۰۸٬۰۰۰ تومان</span><button class="button primary buy-plan" type="button">انتخاب و خرید</button></div>
+<div class="price"><b>۲۰ گیگابایت</b><span>۱۴۴٬۰۰۰ تومان</span><button class="button primary buy-plan" type="button">انتخاب و خرید</button></div>
+<div class="price"><b>۳۰ گیگابایت</b><span>۲۱۶٬۰۰۰ تومان</span><button class="button primary buy-plan" type="button">انتخاب و خرید</button></div>
+<div class="price"><b>۴۰ گیگابایت</b><span>۲۸۸٬۰۰۰ تومان</span><button class="button primary buy-plan" type="button">انتخاب و خرید</button></div>
+<div class="price"><b>۵۰ گیگابایت</b><span>۳۶۰٬۰۰۰ تومان</span><button class="button primary buy-plan" type="button">انتخاب و خرید</button></div>
+<div class="price"><b>۱۰۰ گیگابایت</b><span>۷۲۰٬۰۰۰ تومان</span><button class="button primary buy-plan" type="button">انتخاب و خرید</button></div>
 </div>
-<p class="note">جزئیات و موجودی سرویس‌ها از طریق ربات فروش اعلام می‌شود.</p>
+<p class="note">پس از انتخاب بسته، فاکتور و فرم ارسال رسید نمایش داده می‌شود.</p>
 </section>
 
 
@@ -242,7 +263,7 @@ footer .logo{justify-content:center}
 <div class="card"><div><h3>آیا استفاده از KianNet Free هزینه دارد؟</h3><p>بخش رایگان برنامه بدون هزینه ارائه می‌شود و سهمیه آن روزانه ۷۰ دقیقه اتصال با حجم نامحدود است.</p></div></div>
 <div class="card"><div><h3>سهمیه رایگان چگونه محاسبه می‌شود؟</h3><p>۴۰ دقیقه برای اتصال اول و ۳۰ دقیقه برای اتصال دوم در نظر گرفته شده است. سهمیه هر شب ساعت ۰۰:۰۰ تمدید می‌شود و منتقل نمی‌شود.</p></div></div>
 <div class="card"><div><h3>چرا نتیجه Ping سرورها متفاوت است؟</h3><p>وضعیت شبکه و مسیر ارتباطی تغییر می‌کند. تست Ping فقط زمان پاسخ‌گویی را نشان می‌دهد و سرعت یا پایداری نهایی را تضمین نمی‌کند.</p></div></div>
-<div class="card"><div><h3>چطور بسته اینترنتی بخرم؟</h3><p>روی دکمه خرید هر بسته بزن تا ربات رسمی KianNet باز شود و مراحل سفارش را دنبال کنی.</p></div></div>
+<div class="card"><div><h3>چطور بسته اینترنتی بخرم؟</h3><p>حجم موردنظر را انتخاب کن، فاکتور را ببین و پس از کارت‌به‌کارت، تصویر رسید را از فرم سایت ارسال کن.</p></div></div>
 <div class="card"><div><h3>اگر برنامه یا سرویس کار نکرد چه کنم؟</h3><p>نسخه برنامه و اتصال اینترنت را بررسی کن و سپس با توضیح مشکل از طریق پشتیبانی رسمی پیام بده.</p></div></div>
 <div class="card"><div><h3>از کجا نسخه جدید را دریافت کنم؟</h3><p>آخرین نسخه KianNet VPN 2.4.5 را از دکمه دانلود همین وب‌سایت دریافت کن.</p></div></div>
 </div>
@@ -273,5 +294,56 @@ footer .logo{justify-content:center}
 <p>© KianNet - All Rights Reserved</p>
 </footer>
 </div>
+
+<div class="order-overlay" id="orderOverlay" aria-hidden="true">
+ <div class="order-box" role="dialog" aria-modal="true" aria-labelledby="invoiceTitle">
+  <div class="order-head"><h2 id="invoiceTitle">🧾 فاکتور خرید کیان‌نت</h2><button class="order-close" id="closeOrder" aria-label="بستن">×</button></div>
+  <div class="invoice-row"><span>سرویس انتخابی</span><b id="invoicePackage">—</b></div>
+  <div class="invoice-row"><span>قیمت هر گیگابایت</span><b>۷٬۲۰۰ تومان</b></div>
+  <div class="invoice-row"><span>مبلغ قابل پرداخت</span><b class="invoice-total" id="invoiceAmount">—</b></div>
+  <div class="card-info">
+   <small>واریز کارت‌به‌کارت به نام مدیر فروشگاه</small>
+   <strong>شماره کارت هنوز ثبت نشده</strong>
+   <small>پس از واردکردن شماره کارت، این بخش آماده پرداخت می‌شود.</small>
+  </div>
+  <label class="receipt-label" for="receiptFile">تصویر رسید پرداخت را انتخاب کن</label>
+  <input class="receipt-file" id="receiptFile" type="file" accept="image/*,.pdf">
+  <button class="button primary receipt-send" id="sendReceipt" type="button">📤 ارسال رسید پرداخت</button>
+  <p class="order-hint">رسید همراه با حجم انتخابی و مبلغ سفارش برای مدیر ارسال خواهد شد.</p>
+  <div class="order-status" id="orderStatus" role="status"></div>
+ </div>
+</div>
+<script>
+(function(){
+ const overlay=document.getElementById('orderOverlay');
+ const packageEl=document.getElementById('invoicePackage');
+ const amountEl=document.getElementById('invoiceAmount');
+ const fileEl=document.getElementById('receiptFile');
+ const statusEl=document.getElementById('orderStatus');
+ const plans=[3,5,10,15,20,30,40,50,100];
+ function faNum(n){return new Intl.NumberFormat('fa-IR').format(n)}
+ function openOrder(button){
+   const card=button.closest('.price');
+   const label=card.querySelector('b').textContent.trim();
+   const gb=plans.find(n=>label.includes(String(n)) || label.includes(faNum(n)));
+   if(!gb)return;
+   packageEl.textContent=faNum(gb)+' گیگابایت';
+   amountEl.textContent=faNum(gb*7200)+' تومان';
+   fileEl.value=''; statusEl.classList.remove('show');
+   overlay.classList.add('show'); overlay.setAttribute('aria-hidden','false');
+ }
+ document.querySelectorAll('.buy-plan').forEach(btn=>btn.addEventListener('click',()=>openOrder(btn)));
+ function close(){overlay.classList.remove('show');overlay.setAttribute('aria-hidden','true')}
+ document.getElementById('closeOrder').addEventListener('click',close);
+ overlay.addEventListener('click',e=>{if(e.target===overlay)close()});
+ document.getElementById('sendReceipt').addEventListener('click',()=>{
+   statusEl.textContent=fileEl.files.length
+    ?'ظاهر فاکتور و انتخاب رسید آماده است؛ برای ارسال واقعی به ربات، باید سرویس امن سمت سرور (Worker) متصل و شماره کارت ثبت شود.'
+    :'لطفاً ابتدا تصویر یا فایل رسید پرداخت را انتخاب کن.';
+   statusEl.classList.add('show');
+ });
+})();
+</script>
+
 </body>
 </html>
